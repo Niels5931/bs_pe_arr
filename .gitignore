@@ -1,0 +1,13 @@
+cores/*/_*
+cores/*/syn/_*
+_*/
+external/*
+cores/*/synth/asic/runs/
+cores/*/synth/asic/*.syn.v
+cores/*/synth/asic/*.json
+cores/*/synth/fpga/_project/
+*.raw
+*.gds
+*.gds.gz
+*.mag
+*.spice-raw/
